@@ -1,31 +1,87 @@
-# LuckyMix
+# LuckyMix — EuroMillions Smart Randomizer
 
-A Next.js EuroMillions companion app that generates interactive ticket ideas and now calculates hot/cold number pools from real draw-history data.
+LuckyMix is a modern, interactive EuroMillions number generator built with **Next.js**.  
+It helps users generate valid EuroMillions tickets using different randomized modes such as pure random, hot-number mix, cold-number mix, personal numbers, anti-crowd logic, and hybrid smart generation.
 
-## What changed
+The app is designed for **entertainment and responsible play only**. It does not predict lottery results.
 
-- Added `/api/stats`, a Next.js API route that fetches EuroMillions draw history from `https://euromillions.api.pedromealha.dev/v1/draws`.
-- Added a fallback to the older `/draws` endpoint.
-- Added robust parsing for common draw-history JSON shapes.
-- Automatically computes:
-  - hot main numbers
-  - cold main numbers
-  - hot Lucky Stars
-  - cold Lucky Stars
-  - latest parsed draw
-  - total number of parsed draws
-- The generator now uses the live computed pools instead of placeholder constants whenever the API is reachable.
-- The UI includes a refresh button, live stats status, top hot numbers, latest parsed draw, and error fallback.
+---
 
-## Run locally
+## Features
 
-```bash
-npm install
-npm run dev
-```
+- Generate valid EuroMillions tickets:
+  - 5 main numbers from 1–50
+  - 2 Lucky Stars from 1–12
 
-Open `http://localhost:3000`.
+- Multiple generator modes:
+  - Pure Random
+  - Hot Top-K
+  - Cold Mix
+  - Personal Mix
+  - Anti-Crowd
+  - Hybrid Smart
 
-## Important note
+- Live historical draw statistics:
+  - Hot main numbers
+  - Cold main numbers
+  - Hot Lucky Stars
+  - Cold Lucky Stars
+  - Latest parsed draw
+  - Total historical draws loaded
 
-Historical frequency does not predict future draws. EuroMillions is random; the stats are for entertainment, tracking, and responsible play.
+- Personal number input:
+  - Add your own lucky main numbers
+  - Add your own lucky stars
+
+- Weekly budget control:
+  - Set weekly lotto budget
+  - Set cost per ticket
+  - Track estimated spending
+
+- Match checker:
+  - Paste latest draw numbers
+  - Compare saved tickets
+  - See how many main numbers and stars matched
+
+- Saved ticket history using browser localStorage
+
+- Responsive dark jackpot-style UI
+
+---
+
+## Important Disclaimer
+
+EuroMillions draws are random.
+
+Historical hot and cold numbers are based on past frequency only. They do **not** increase the chance of winning and do **not** predict future results.
+
+LuckyMix is for entertainment, tracking, and responsible play only.
+
+---
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS / custom global CSS
+- Next.js API Routes
+- Browser localStorage
+
+---
+
+## Project Structure
+
+```txt
+luckymix-app/
+├── app/
+│   ├── api/
+│   │   └── stats/
+│   │       └── route.ts
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+└── README.md
