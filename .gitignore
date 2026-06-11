@@ -1,0 +1,78 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build files
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Coverage
+coverage/
+
+# Vercel
+.vercel/
+
+# Turbopack
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# ESLint cache
+.eslintcache
+
+# Generated package archives
+*.tgz
+
+# Python (if used)
+__pycache__/
+*.pyc
+
+# SQLite databases
+*.sqlite
+*.db
+
+# Local uploads (if applicable)
+uploads/
+public/uploads/
+
+# Secrets
+*.pem
+*.key
+*.crt
